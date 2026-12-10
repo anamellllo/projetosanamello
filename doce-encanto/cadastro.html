@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro | Doce Encanto</title>
+<meta name="description" content="Cadastre-se na Doce Encanto e aproveite promoções exclusivas, novidades e sabores sazonais.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+        <img src="assets/doceencanto.png">
+      <span class="logo-text">Doce <span class="accent">Encanto</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html" class="nav-link active">Início</a></li>
+        <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+        <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+        <li><a href="cadastro.html" class="nav-link">Cadastro</a></li>
+        <li><a href="contato.html" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Faça parte</span>
+      <h1>Crie sua Conta</h1>
+      <p>Cadastre-se para acompanhar novidades, novos sabores e promoções exclusivas da Doce Encanto.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="form-card form-card--centered">
+        <h2 class="form-title">Seus dados</h2>
+        <p class="form-subtitle">Campos marcados com * são obrigatórios.</p>
+
+        <form id="formCadastro" novalidate>
+          <div class="form-group">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name">
+            <span class="error-message" id="erro-nome"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email">
+            <span class="error-message" id="erro-email"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefone">Telefone *</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" maxlength="15">
+              <span class="error-message" id="erro-telefone"></span>
+            </div>
+            <div class="form-group">
+              <label for="nascimento">Data de nascimento *</label>
+              <input type="date" id="nascimento" name="nascimento" autocomplete="bday">
+              <span class="error-message" id="erro-nascimento"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senha">Senha *</label>
+              <input type="password" id="senha" name="senha" placeholder="Mínimo 6 caracteres" autocomplete="new-password">
+              <span class="error-message" id="erro-senha"></span>
+              <span class="field-hint">Use letras e números, com pelo menos 6 caracteres.</span>
+            </div>
+            <div class="form-group">
+              <label for="confirmarSenha">Confirmar senha *</label>
+              <input type="password" id="confirmarSenha" name="confirmarSenha" placeholder="Repita a senha" autocomplete="new-password">
+              <span class="error-message" id="erro-confirmarSenha"></span>
+            </div>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="termos" name="termos">
+            <label for="termos">Li e aceito os <a href="#">termos de uso</a> e a <a href="#">política de privacidade</a> *</label>
+          </div>
+          <span class="error-message" id="erro-termos"></span>
+
+          <button type="submit" class="btn btn-primary btn-block">Cadastrar</button>
+
+          <div class="form-feedback" id="feedbackCadastro" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+     <img src="assets/doceencanto.png">
+      <div>
+        <span class="footer-logo-text">Doce <span class="accent">Encanto</span></span>
+        <p>Doces artesanais feitos à mão, com ingredientes selecionados e muito carinho desde 2014.</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre a Empresa</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="mailto:contato@doceencanto.com.br">contato@doceencanto.com.br</a></li>
+        <li><a href="tel:+551140028922">(11) 4002-8922</a></li>
+        <li>Rua das Delícias, 123 — Centro</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="anoAtual">2026</span> Doce Encanto. Todos os direitos reservados.</span>
+    <span>Feito com amor e muito carinho.</span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/cadastro.js"></script>
+</body>
+</html>

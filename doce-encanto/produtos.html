@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos | Doce Encanto</title>
+<meta name="description" content="Conheça o cardápio completo da Doce Encanto: bolos, brigadeiros, tortas, cupcakes, donuts e muito mais, feitos à mão.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+        <img src="assets/doceencanto.png">
+      <span class="logo-text">Doce <span class="accent">Encanto</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html" class="nav-link active">Início</a></li>
+        <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+        <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+        <li><a href="cadastro.html" class="nav-link">Cadastro</a></li>
+        <li><a href="contato.html" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Cardápio completo</span>
+      <h1>Nossos Produtos</h1>
+      <p>Tudo feito à mão, em pequenos lotes, com ingredientes selecionados. Escolha seu doce favorito (ou todos eles).</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cards-grid cards-grid--products">
+
+        <article class="card product-card">
+          <span class="product-tag">Favorito</span>
+          <div class="product-art">
+            <img src="assets/cupframb.png">
+          </div>
+          <h3 class="product-name">Cupcake de Framboesa</h3>
+          <p class="product-desc">Massa fofinha de vanilla com cobertura cremosa de framboesa e raspas de chocolate.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 9,90</span>
+            <button type="button" class="fav-btn" data-produto="cupcake-framboesa" aria-pressed="false" aria-label="Favoritar Cupcake de Framboesa">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <span class="product-tag">Mais vendido</span>
+          <div class="product-art">
+            <img src="assets/bolochoc.png">
+          </div>
+          <h3 class="product-name">Fatia de Bolo de Chocolate</h3>
+          <p class="product-desc">Camadas úmidas de chocolate meio-amargo com recheio de doce de leite.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 14,50</span>
+            <button type="button" class="fav-btn" data-produto="bolo-chocolate" aria-pressed="false" aria-label="Favoritar Fatia de Bolo de Chocolate">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-art">
+            <img src="assets/brig.png">
+          </div>
+          <h3 class="product-name">Brigadeiro Gourmet</h3>
+          <p class="product-desc">O clássico brasileiro, feito com chocolate belga e finalizado à mão, um a um.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 4,90 <small>/un.</small></span>
+            <button type="button" class="fav-btn" data-produto="brigadeiro" aria-pressed="false" aria-label="Favoritar Brigadeiro Gourmet">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <span class="product-tag">Novo</span>
+          <div class="product-art">
+            <img src="assets/mac.png">
+          </div>
+          <h3 class="product-name">Macaron de Pistache</h3>
+          <p class="product-desc">Casquinhas crocantes francesas com recheio cremoso de pistache torrado.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 7,90</span>
+            <button type="button" class="fav-btn" data-produto="macaron" aria-pressed="false" aria-label="Favoritar Macaron de Pistache">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-art">
+            <img src="assets/donuts.png">
+          </div>
+          <h3 class="product-name">Donut Confeitado</h3>
+          <p class="product-desc">Massa fofa fermentada lentamente, coberta com glacê de framboesa e granulado.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 11,90</span>
+            <button type="button" class="fav-btn" data-produto="donut" aria-pressed="false" aria-label="Favoritar Donut Confeitado">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-art">
+            <img src="assets/cooki.png">
+          </div>
+          <h3 class="product-name">Cookie Trufado</h3>
+          <p class="product-desc">Cookie amanteigado recheado com gotas de chocolate meio-amargo e centro derretido.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 8,50</span>
+            <button type="button" class="fav-btn" data-produto="cookie" aria-pressed="false" aria-label="Favoritar Cookie Trufado">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-art">
+            <img src="assets/tort.png">
+          </div>
+          <h3 class="product-name">Torta de Frutas Vermelhas</h3>
+          <p class="product-desc">Base crocante, creme de confeiteiro e frutas vermelhas frescas selecionadas.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 16,90 <small>/fatia</small></span>
+            <button type="button" class="fav-btn" data-produto="torta" aria-pressed="false" aria-label="Favoritar Torta de Frutas Vermelhas">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-art">
+            <img src="assets/brown.png">
+          </div>
+          <h3 class="product-name">Brownie Recheado</h3>
+          <p class="product-desc">Massa densa de chocolate com recheio cremoso e finalização com flor de sal.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 10,90</span>
+            <button type="button" class="fav-btn" data-produto="brownie" aria-pressed="false" aria-label="Favoritar Brownie Recheado">♡</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+     <img src="assets/doceencanto.png">
+      <div>
+        <span class="footer-logo-text">Doce <span class="accent">Encanto</span></span>
+        <p>Doces artesanais feitos à mão, com ingredientes selecionados e muito carinho desde 2014.</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre a Empresa</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="mailto:contato@doceencanto.com.br">contato@doceencanto.com.br</a></li>
+        <li><a href="tel:+551140028922">(11) 4002-8922</a></li>
+        <li>Rua das Delícias, 123 — Centro</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="anoAtual">2026</span> Doce Encanto. Todos os direitos reservados.</span>
+    <span>Feito com amor e muito carinho.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

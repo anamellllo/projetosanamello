@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doce Encanto | Doceria Artesanal</title>
+<meta name="description" content="Doce Encanto — doceria artesanal especializada em bolos, brigadeiros, tortas e cupcakes feitos à mão. Cada doce, um momento de encantamento.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+        <img src="assets/doceencanto.png">
+      <span class="logo-text">Doce <span class="accent">Encanto</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html" class="nav-link active">Início</a></li>
+        <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+        <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+        <li><a href="cadastro.html" class="nav-link">Cadastro</a></li>
+        <li><a href="contato.html" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <section class="hero" aria-label="Apresentação da Doce Encanto">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="eyebrow">Doceria artesanal · desde 2014</span>
+        <h1 class="hero-title">Doce <span class="accent">Encanto</span></h1>
+        <p class="hero-slogan">"Cada doce, um momento de encantamento."</p>
+        <p class="hero-text">Bolos, brigadeiros, tortas e cupcakes feitos à mão, em pequenos lotes, com ingredientes selecionados e a receita de família que deu início a tudo isso.</p>
+        <div class="hero-actions">
+          <a href="produtos.html" class="btn btn-primary">Ver Produtos</a>
+          <a href="sobre.html" class="btn btn-ghost">Conheça nossa história</a>
+        </div>
+      </div>
+
+      <div class="hero-shelf" aria-hidden="true">
+        <div class="shelf-item">
+          <img src="assets/cupframb.png">
+        </div>
+        <div class="shelf-item">
+         <img src="assets/donuts.png">
+        </div>
+        <div class="shelf-item">
+          <img src="assets/bolochoc.png">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="titulo-destaques">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Por que Doce Encanto</span>
+        <h2 class="section-title" id="titulo-destaques">O que adoça nossos doces</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="card highlight-card">
+          <div class="highlight-icon" aria-hidden="true"><img src="assets/farin.png" class="img-peq"></div>
+          <h3>Ingredientes Selecionados</h3>
+          <p>Trabalhamos com chocolate de origem, frutas frescas e nada de conservantes ou misturas industrializadas.</p>
+        </article>
+        <article class="card highlight-card">
+          <div class="highlight-icon" aria-hidden="true"><img src="assets/mao.png" class="img-peq"></div>
+          <h3>Feito à Mão, Todos os Dias</h3>
+          <p>Cada bolo, brigadeiro e torta é produzido em pequenos lotes, com o cuidado de quem faz para alguém especial.</p>
+        </article>
+        <article class="card highlight-card">
+          <div class="highlight-icon" aria-hidden="true"><img src="assets/emba.png" class="img-peq"></div>
+          <h3>Embalagem que Encanta</h3>
+          <p>Sua encomenda chega embrulhada com tanto carinho quanto o doce que tem dentro — pronta para presentear.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="titulo-destaques-produtos">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Cardápio</span>
+        <h2 class="section-title" id="titulo-destaques-produtos">Destaques da Semana</h2>
+        <p class="section-lead">Uma pequena amostra do que sai da nossa cozinha. O cardápio completo está te esperando na página de produtos.</p>
+      </div>
+
+      <div class="cards-grid cards-grid--products">
+        <article class="card product-card">
+          <span class="product-tag">Favorito</span>
+          <div class="product-art">
+          <img src="assets/cupframb.png">
+          </div>
+          <h3 class="product-name">Cupcake de Framboesa</h3>
+          <p class="product-desc">Massa fofinha de vanilla com cobertura cremosa de framboesa.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 9,90</span>
+            <button type="button" class="fav-btn" data-produto="cupcake-framboesa" aria-pressed="false" aria-label="Favoritar Cupcake de Framboesa">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <span class="product-tag">Mais vendido</span>
+          <div class="product-art">
+          <img src="assets/bolochoc.png">
+          </div>
+          <h3 class="product-name">Fatia de Bolo de Chocolate</h3>
+          <p class="product-desc">Camadas úmidas com recheio de doce de leite e cobertura brilhante.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 14,50</span>
+            <button type="button" class="fav-btn" data-produto="bolo-chocolate" aria-pressed="false" aria-label="Favoritar Fatia de Bolo de Chocolate">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-art">
+          <img src="assets/brig.png">
+          </div>
+          <h3 class="product-name">Brigadeiro Gourmet</h3>
+          <p class="product-desc">O clássico brasileiro, feito com chocolate belga e finalizado à mão.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 4,90</span>
+            <button type="button" class="fav-btn" data-produto="brigadeiro" aria-pressed="false" aria-label="Favoritar Brigadeiro Gourmet">♡</button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <span class="product-tag">Novo</span>
+          <div class="product-art">
+            <img src="assets/donuts.png">
+          </div>
+          <h3 class="product-name">Donut Confeitado</h3>
+          <p class="product-desc">Massa fofa fermentada lentamente, coberta com glacê de framboesa.</p>
+          <div class="product-footer">
+            <span class="product-price">R$ 11,90</span>
+            <button type="button" class="fav-btn" data-produto="donut" aria-pressed="false" aria-label="Favoritar Donut Confeitado">♡</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center" style="margin-top: var(--space-lg);">
+        <a href="produtos.html" class="btn btn-outline">Ver Cardápio Completo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <span class="eyebrow">Fique por dentro</span>
+      <h2>Quer receber novidades e promoções?</h2>
+      <p>Cadastre-se e seja a primeira pessoa a saber dos nossos lançamentos, sabores sazonais e descontos exclusivos.</p>
+      <a href="cadastro.html" class="btn btn-primary">Fazer Cadastro</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+     <img src="assets/doceencanto.png">
+      <div>
+        <span class="footer-logo-text">Doce <span class="accent">Encanto</span></span>
+        <p>Doces artesanais feitos à mão, com ingredientes selecionados e muito carinho desde 2014.</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre a Empresa</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="mailto:contato@doceencanto.com.br">contato@doceencanto.com.br</a></li>
+        <li><a href="tel:+551140028922">(11) 4002-8922</a></li>
+        <li>Rua das Delícias, 123 — Centro</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="anoAtual">2026</span> Doce Encanto. Todos os direitos reservados.</span>
+    <span>Feito com amor e muito carinho.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
